@@ -1,0 +1,17 @@
+[project]
+name = "shoplearn"
+version = "0.1.0"
+description = "A tabular Q-learner for a one-product shop that remembers between sessions"
+readme = "README.md"
+requires-python = "==3.12.*"
+dependencies = ["numpy==2.3.5"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
